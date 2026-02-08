@@ -1,0 +1,22 @@
+lzc-sdk-version: "0.1"
+name: Astro
+package: xyz.mxue.astro
+version: 0.0.3
+description: Astro 是一款简单、开源、可扩展、轻量级的仪表板，适用于您所有的自托管服务。
+homepage: https://github.com/igorsheg/astro
+author: igorsheg
+application:
+  subdomain: astro
+  background_task: false
+  multi_instance: false
+  gpu_accel: false
+  kvm_accel: false
+  usb_accel: false
+  routes:
+    - /=http://astro.xyz.mxue.astro.lzcapp:8088/
+services:
+  astro:
+    image: registry.lazycat.cloud/mxuexxmy/igorsheg/astro:ea2c1facf18f673e
+    binds:
+      - /lzcapp/var/data:/app/server/data
+      - /lzcapp/var/logos:/app/web/public/logos

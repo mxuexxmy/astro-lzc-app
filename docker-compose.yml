@@ -1,0 +1,9 @@
+services:
+  astro:
+    image: igorsheg/astro
+    container_name: astro
+    ports:
+      - "8088:8088"
+    volumes:
+      - /volume1/docker/astro:/app/server/data
+      - /volume1/docker/astro:/app/web/public/logos

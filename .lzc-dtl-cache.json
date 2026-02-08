@@ -1,0 +1,36 @@
+{
+  "name": "Astro",
+  "package": "xyz.mxue.astro",
+  "description": "Astro 是一款简单、开源、可扩展、轻量级的仪表板，适用于您所有的自托管服务。",
+  "homepage": "https://github.com/igorsheg/astro",
+  "author": "igorsheg",
+  "app_features": [],
+  "subdomain": "astro",
+  "version": "0.0.3",
+  "iconPath": "lzc-app-icon.png",
+  "composePath": "docker-compose.yml",
+  "unsupported_platforms": [],
+  "lastRouteType": "from_compose",
+  "port_mappings": {
+    "astro_8088_8088": {
+      "use": true,
+      "type": "http",
+      "path": "/",
+      "targetPath": "/"
+    }
+  },
+  "image_igorsheg_astro": {
+    "originalImage": "igorsheg/astro",
+    "pushTarget": "lazycat",
+    "newImageName": "registry.lazycat.cloud/mxuexxmy/igorsheg/astro:ea2c1facf18f673e",
+    "timestamp": "2025-03-09T10:15:03.510Z"
+  },
+  "astro_volume_/server/data_action": "emptyDir",
+  "astro_volume_/server/data_location": "app_data",
+  "astro_volume_/app/server/data_action": "emptyDir",
+  "astro_volume_/app/server/data_location": "app_data",
+  "astro_volume_/app_action": "emptyDir",
+  "astro_volume_/app_location": "app_data",
+  "astro_volume_/app/web/public/logos_action": "emptyDir",
+  "astro_volume_/app/web/public/logos_location": "app_data"
+}
